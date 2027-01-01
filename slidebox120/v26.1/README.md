@@ -3,7 +3,7 @@
 
 | | |
 | :---: | :---: |
-| <img src="./Slidebox120.26.1-01.jpg" alt="Slidebox Image" width="300" /> | <img src="./Slidebox120.26.1-09.jpg" alt="Slidebox Image" width="300" /> |
+| <img src="./images/Slidebox120.26.1-01.jpg" alt="Slidebox Image" width="300" /> | <img src="./images/Slidebox120.26.1-09.jpg" alt="Slidebox Image" width="300" /> |
 
 ## Overview
 
@@ -23,7 +23,7 @@ The motion sensor light slides into the base, with the sensor and controls at th
 
 | | |
 | :---: | :---: |
-| <img src="./Slidebox120.26.1-02.jpg" alt="Slidebox Image" width="300" /> | <img src="./Slidebox120.26.1-03.jpg" alt="Slidebox Image" width="300" /> |
+| <img src="./images/Slidebox120.26.1-02.jpg" alt="Slidebox Image" width="300" /> | <img src="./images/Slidebox120.26.1-03.jpg" alt="Slidebox Image" width="300" /> |
 
 Slide holders are in two pieces, a top and a bottom. The top, which will be on top and visible
 when attached to the base, requires 4 6x3mm round magnets inserted into the 4 hexagonal holes.
@@ -38,14 +38,14 @@ to the base. To store a slide holder with slides in it, use a small binder clip 
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="./Slidebox120.26.1-04.jpg" alt="Slidebox Image" width="240" /> | <img src="./Slidebox120.26.1-05.jpg" alt="Slidebox Image" width="240" /> | <img src="./Slidebox120.26.1-06.jpg" alt="Slidebox Image" width="240" /> |
+| <img src="./images/Slidebox120.26.1-04.jpg" alt="Slidebox Image" width="240" /> | <img src="./images/Slidebox120.26.1-05.jpg" alt="Slidebox Image" width="240" /> | <img src="./images/Slidebox120.26.1-06.jpg" alt="Slidebox Image" width="240" /> |
 
 The holder bottoms have grooves along each long side that should fit in the raised edges on the 
 base, to help align the magnets.
 
 | | |
 | :---: | :---: |
-| <img src="./Slidebox120.26.1-07.jpg" alt="Slidebox Image" width="300" /> | <img src="./Slidebox120.26.1-08.jpg" alt="Slidebox Image" width="300" /> |
+| <img src="./images/Slidebox120.26.1-07.jpg" alt="Slidebox Image" width="300" /> | <img src="./images/Slidebox120.26.1-08.jpg" alt="Slidebox Image" width="300" /> |
 
 
 ### Magnets

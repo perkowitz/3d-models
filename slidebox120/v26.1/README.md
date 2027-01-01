@@ -17,7 +17,11 @@ enough to hold the light and a Slidebox120 frame on most magnetic surfaces. The 
 day and night motion-sensitive modes.
 
 
-## Assembly
+## Printing & Assembly
+
+The base should be printed vertically, resting on the closed end. I usually print with an
+outer brim of 20mm for extra bed adhesion. Supports are needed for the crossbar. The slide
+holders should be printed flat.
 
 The motion sensor light slides into the base, with the sensor and controls at the open end. 
 
